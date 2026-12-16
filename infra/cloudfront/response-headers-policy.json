@@ -1,6 +1,6 @@
 {
     "Name": "portfolio-security-headers",
-    "Comment": "Security headers for icabrera-portfolio.com",
+    "Comment": "Security headers for icabrera.com",
     "SecurityHeadersConfig": {
         "StrictTransportSecurity": {
             "Override": true,

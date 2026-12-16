@@ -1,9 +1,9 @@
 // CloudFront Function (cloudfront-js-2.0), viewer request, default behaviour.
-//   www.icabrera-portfolio.com/*, *.cloudfront.net/*  -> 301 https://icabrera-portfolio.com/*
+//   www.icabrera.com/*, *.cloudfront.net/*  -> 301 https://icabrera.com/*
 //   moved URLs (see MOVED)                           -> 301 to their new path
 //   /folder                                          -> 301 /folder/
 //   /folder/                                         -> served from /folder/index.html (S3 has no index documents)
-var CANONICAL_HOST = 'icabrera-portfolio.com';
+var CANONICAL_HOST = 'icabrera.com';
 
 var MOVED = {
     '/index.html': '/',

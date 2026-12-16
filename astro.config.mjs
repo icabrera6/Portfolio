@@ -14,7 +14,7 @@ function contentLastModified() {
 }
 
 export default defineConfig({
-    site: 'https://icabrera-portfolio.com',
+    site: 'https://icabrera.com',
     trailingSlash: 'always',
 
     // Spanish at the root, English under /en/

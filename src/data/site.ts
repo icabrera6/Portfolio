@@ -5,7 +5,7 @@ import portfolioDiagram from '../assets/Diagrama_Portfolio_AWS.png';
 import armarioDiagram from '../assets/Armario.svg?url';
 import mynotesDiagram from '../assets/MyNotes.svg?url';
 
-export const SITE_URL = 'https://icabrera-portfolio.com';
+export const SITE_URL = 'https://icabrera.com';
 export const OG_IMAGE = `${SITE_URL}/og-image.jpg`;
 
 export const person = {

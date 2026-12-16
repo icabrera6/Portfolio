@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Applies the CloudFront setup for icabrera-portfolio.com (distribution E34Z96GLOCBRS4):
+# Applies the CloudFront setup for icabrera.com (distribution E34Z96GLOCBRS4):
 #   1. CloudFront Function "portfolio-redirects" (www -> apex, /index.html -> /), tested before publishing
 #   2. Response headers policy "portfolio-security-headers" (HSTS, CSP, nosniff, frame and referrer policies)
 #   3. Distribution: attach both, answer missing objects (S3 403/404) with /404.html and a real 404,
@@ -29,7 +29,7 @@ ETAG=$(aws cloudfront describe-function --name "$FN" --query ETag --output text)
 cat > "$TMP/event.json" <<'EOF'
 {"version": "1.0", "context": {"eventType": "viewer-request"}, "viewer": {"ip": "198.51.100.1"},
  "request": {"method": "GET", "uri": "/", "querystring": {}, "cookies": {},
-             "headers": {"host": {"value": "www.icabrera-portfolio.com"}}}}
+             "headers": {"host": {"value": "www.icabrera.com"}}}}
 EOF
 aws cloudfront test-function --name "$FN" --if-match "$ETAG" --stage DEVELOPMENT \
     --event-object "fileb://$TMP/event.json" --query 'TestResult.FunctionOutput' --output text \

@@ -73,7 +73,7 @@ jobs:
           echo "✅ Deployment completed successfully!"
           echo ""
           echo "🌐 Portfolio URLs:"
-          echo "  Custom Domain: https://icabrera-portfolio.com"
+          echo "  Custom Domain: https://icabrera.com"
           echo "  CloudFront: https://d1brxm97sxg46g.cloudfront.net"
           echo ""
           echo "⏰ Changes may take 1-5 minutes to propagate through CloudFront"
